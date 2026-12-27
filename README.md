@@ -1,6 +1,6 @@
 # Groupthink
 
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/aunysillyme-dev/groupthink/badge)](https://scorecard.dev/viewer/?uri=github.com/aunysillyme-dev/groupthink)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/aunysillyme/groupthink/badge)](https://scorecard.dev/viewer/?uri=github.com/aunysillyme/groupthink)
 
 **Group decisions that never hold a vote.**
 
@@ -79,3 +79,21 @@ Made in a 30-minute live build window for **[Camp AI](https://campai.space)**, S
 Camp AI is run by Cortex Research Group: a theme drops, everyone builds against the clock, then everyone rates everyone. It is the reason this exists, and the 30 minutes is the point.
 
 Shout out to Mansa for running it: [@NFTmansa](https://x.com/NFTmansa) on X, [NFTcolumn](https://github.com/NFTcolumn) on GitHub. The platform itself is open source under MIT: [cortexresearch/camp-ai-platform](https://github.com/cortexresearch/camp-ai-platform).
+
+## Common questions
+
+### How is Groupthink different from a normal group poll or voting app?
+
+Groupthink never holds a majority vote. Instead, everyone enters what they want, options are ruled out only by a named person's stated limit, and a decision finishes only when every participant signs off.
+
+### Who is Groupthink built for?
+
+It is built for small teams, friend groups, and collaborators making shared decisions where majority voting leaves someone stuck with a bad option.
+
+### Do I need an account or build step to run Groupthink?
+
+No. You can use the hosted web app directly at [aunysillyme.github.io/groupthink](https://aunysillyme.github.io/groupthink/) or open `index.html` locally with zero dependencies.
+
+### How does Groupthink prevent deadlock?
+
+When stated constraints eliminate every option, Groupthink shows the exact blocking limits so the group can negotiate a real trade-off instead of silently stalling.

@@ -1,0 +1,11 @@
+# Groupthink
+
+> Group decision web app without voting: rule options out by each person's stated limits until everyone signs off. Zero-dependency HTML app + Cloudflare Worker.
+
+Live app: https://aunysillyme.github.io/groupthink/
+
+## Overview
+
+- [README](https://github.com/aunysillyme/groupthink/blob/main/README.md): How limit-based group decisions work, architecture, local setup, and common questions.
+- [Frontend source](https://github.com/aunysillyme/groupthink/blob/main/index.html): Single-file HTML, CSS, and vanilla JavaScript frontend.
+- [More projects by Auny](https://aunysillyme.dev): Open-source AI tools and web apps by AunySillyMe.
